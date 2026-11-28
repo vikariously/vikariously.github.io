@@ -52,11 +52,14 @@ A bright, floral riff on a classic gin buck (or gin mule). Nolet's Silver Gin br
 * 2 oz. Nolet's Silver Gin
 * 1 oz. fresh lime juice
 * 5 oz. Q Hibiscus Ginger Beer
+* 1 dried candied hibiscus flower (optional), for garnish
 
 ## Directions
 
 1. Pour the gin and fresh lime juice into an ice-filled highball glass or copper mug.
 
 1. Top with the hibiscus ginger beer and stir gently to combine.
+
+1. If using a hibiscus flower for garnish, place it on a cocktail pick and set it across the rim.
 
 ---
