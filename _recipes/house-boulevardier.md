@@ -53,7 +53,7 @@ Our house take on the classic Boulevardier, leaning on the spicy backbone of a h
 * 1 oz. Cocchi Vermouth di Torino
 * ¾ oz. Campari
 * 1 large ice cube
-* 1 wide strip lemon peel (optional), for garnish
+* 1 wide strip lemon or orange peel (optional), for garnish
 
 ## Directions
 
@@ -61,6 +61,6 @@ Our house take on the classic Boulevardier, leaning on the spicy backbone of a h
 
 1. Strain into a lowball glass over 1 large ice cube.
 
-1. If using the optional lemon peel garnish, express the peel over the glass before dropping it in.
+1. If using the optional lemon or orange peel garnish, express the peel over the glass before dropping it in.
 
 ---
