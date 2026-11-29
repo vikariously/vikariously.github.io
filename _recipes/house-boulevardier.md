@@ -43,7 +43,7 @@ greenroom:
   shelf: classic
 ---
 
-Our house take on the classic Boulevardier, leaning on the spicy backbone of a high-rye bourbon to balance the rich sweet vermouth and slightly dialed-back Campari. Stirred and served over a single large cube with a bright hit of lemon oil, it is a bold, bittersweet sipper for any evening.
+Our house take on the classic Boulevardier, leaning on the spicy backbone of a high-rye bourbon to balance the rich sweet vermouth and slightly dialed-back Campari. Stirred and served over a single large cube with a bright hit of orange oil, it is a bold, bittersweet sipper for any evening.
 
 **Yield:** 1 cocktail
 
