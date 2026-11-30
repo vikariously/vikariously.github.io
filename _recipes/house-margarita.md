@@ -51,14 +51,16 @@ Our go-to house Margarita built on reposado tequila, Cointreau, and diluted agav
 
 * 2 oz. Cimarron Reposado Tequila
 * ½ oz. Cointreau
-* 1 oz. diluted agave syrup
+* 1 oz. diluted agave syrup (1:1 agave syrup and warm water)
 * 1 oz. fresh squeezed lime juice
 * 2 dashes orange bitters
 * 1 lime wheel (optional), for garnish
 
 ## Directions
 
-1. Combine the tequila, Cointreau, diluted agave syrup, lime juice, and orange bitters in a mixing glass with ice and stir until combined and chilled.
+1. Begin by making a small amount of diluted agave syrup, by combining agave syrup with warm water 1:1. I use Agave in the Raw, and by itself I find the agave syrup much too thick to shake effectively, especially once it hits the ice. Once its diluted in warm water, it's easy to measure and shakes nicely with the rest of the drink.
+
+1. Combine the tequila, Cointreau, diluted agave syrup, lime juice, and orange bitters in a shaker with ice and shake until well chilled.
 
 1. Strain into a rocks glass full of fresh ice and optionally garnish with a lime wheel.
 
