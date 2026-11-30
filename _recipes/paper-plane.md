@@ -59,7 +59,7 @@ A modern classic built in four equal parts: bourbon, Aperol, Amaro Nonino, and f
 
 1. Add the bourbon, Aperol, Amaro Nonino, and lemon juice into a shaker with ice and shake until well-chilled.
 
-1. Strain into a coupe glass and garnish with a lemon peel, if using.
+1. Double-strain into a coupe glass and garnish with a twist of lemon peel, if using.
 
 ### Notes
 

@@ -51,7 +51,7 @@ Floral and herbal, with a lovely lilac hue. We make it two ways: shaken and serv
 * 2 oz. Empress 1908 Gin
 * ¾ oz. [Thyme Simple Syrup](/recipes/thyme-simple-syrup)
 * 1 oz. Meyer lemon juice
-* 1 sprig fresh thyme, for garnish
+* (optional) 1 sprig fresh thyme, for garnish
 
 #### Collins:
 * 2 oz. Empress 1908 Gin

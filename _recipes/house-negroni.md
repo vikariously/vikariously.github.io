@@ -52,7 +52,6 @@ Our house proportions for a Negroni: gin-forward with Beefeater, rich Cocchi Ver
 * 1¼ oz. Beefeater Gin
 * 1 oz. Cocchi Vermouth di Torino
 * ¾ oz. Campari
-* 1 large ice cube
 * 1 wide strip lemon peel (optional), for garnish
 
 ## Directions

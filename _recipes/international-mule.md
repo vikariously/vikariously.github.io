@@ -55,23 +55,28 @@ Three takes on the classic ginger beer buck, built right in the glass over ice. 
 * 2 oz. Tito's Vodka
 * 1 oz. fresh lime juice
 * 5 oz. Fever-Tree Ginger Beer
+* (optional) lime wedge, for garnish
 
 #### Mexican Mule:
 
 * 2 oz. Cimarron Blanco Tequila
 * 1 oz. fresh lime juice
 * 5 oz. Fever-Tree Ginger Beer
+* (optional) lime wedge, for garnish
 
 #### London Buck:
 
 * 2 oz. Roku Gin
 * 1 oz. fresh lime juice
 * 5 oz. Q Ginger Beer
+* (optional) lime wedge, for garnish
 
 ## Directions
 
 1. Fill a copper mug or highball glass with ice.
 
 1. Add the spirit and fresh lime juice, top with the ginger beer, and stir gently to combine.
+
+1. Toss in a lime wedge for garnish, if you have one
 
 ---

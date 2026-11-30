@@ -43,7 +43,7 @@ greenroom:
   shelf: novel
 ---
 
-A bright, botanical highball that pairs the herbaceous notes of St. George Botanivore Gin with crisp lemon juice and floral elderflower tonic. It is effortless to build in the glass and makes a refreshing warm-weather sipper.
+A bright, botanical highball that pairs the herbaceous notes of St. George Botanivore Gin with bright lemon juice and floral elderflower tonic. It is effortless to build in the glass and makes a refreshing warm-weather sipper.
 
 **Yield:** 1 cocktail
 

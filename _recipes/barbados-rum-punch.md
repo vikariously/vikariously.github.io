@@ -43,11 +43,11 @@ greenroom:
   shelf: classic
 ---
 
-This Smuggler's Cove cocktail is incredible – rich and sweet, with a bit of lime to cut the rum.
+This Smuggler's Cove cocktail is straight our of their recipe book, and an incredible way to consume rum – rich and sweet from the demerara, with a hit of lime to cut it.
 
 ## Ingredients
 
-* 2 oz. blended aged rum (Barbados)
+* 2 oz. Barbados Aged Rum (e.g. Doorly's 12-year)
 * 1 oz. [SC Demerara Syrup](/recipes/demerara-syrup)
 * 1 oz. fresh lime juice
 * 1 dash Angostura bitters
@@ -55,10 +55,10 @@ This Smuggler's Cove cocktail is incredible – rich and sweet, with a bit of li
 
 ## Directions
 
-1. Fill a footed pilsner with cubed or cracked ice.
+1. Fill a footed pilsner with cubed or cracked ice (or just a highball, if you don't have quite that array of glassware, which I also do not).
 
 1. Add the rum, demerara syrup, lime juice and bitters to a cocktail shaker. Fill with cubed or cracked ice. Shake and strain into the glass.
 
-1. Garnish with freshly grated nutmeg.
+1. Garnish with freshly microplaned whole nutmeg, if you want to be serious. Else: a pinch of ground nutmeg on top does just fine, in a pinch...
 
 ---

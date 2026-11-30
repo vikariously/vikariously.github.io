@@ -43,7 +43,7 @@ greenroom:
   shelf: novel
 ---
 
-A more complex twist on a Greyhound, this bright, fizzy highball is built on Tito's vodka, fresh lemon juice, and crisp grapefruit soda, finished with a few dashes of grapefruit bitters. It is light, tart, and refreshing—ideal for sipping on a warm afternoon with a good book in hand.
+A more complex twist on a Greyhound, this bright, fizzy highball is built on Tito's vodka, fresh lemon juice, and crisp grapefruit soda, finished with a few dashes of grapefruit bitters. It is light, tart, and refreshing — ideal for sipping on a warm afternoon with a good book in hand.
 
 **Yield:** 1 cocktail
 
@@ -53,6 +53,7 @@ A more complex twist on a Greyhound, this bright, fizzy highball is built on Tit
 * 1 oz. fresh squeezed lemon juice
 * 3 dashes grapefruit bitters
 * 5 oz. Fever-Tree grapefruit soda
+* 1/4 grapefruit wheel, for garnish (optional)
 
 ## Directions
 
