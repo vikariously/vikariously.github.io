@@ -43,7 +43,7 @@ greenroom:
   shelf: classic
 ---
 
-Our go-to house Margarita built on reposado tequila, Cointreau, and light agave syrup, with a couple dashes of orange bitters to tie it all together. Stirred with ice and strained over fresh rocks, it is bright, balanced, and dangerously easy to make whenever the mood strikes.
+Our go-to house Margarita built on reposado tequila, Cointreau, and diluted agave syrup, with a couple dashes of orange bitters to tie it all together. Stirred with ice and strained over fresh rocks, it is bright, balanced, and dangerously easy to make whenever the mood strikes.
 
 **Yield:** 1 cocktail
 
@@ -51,19 +51,19 @@ Our go-to house Margarita built on reposado tequila, Cointreau, and light agave 
 
 * 2 oz. Cimarron Reposado Tequila
 * ½ oz. Cointreau
-* 1 oz. light agave syrup
+* 1 oz. diluted agave syrup
 * 1 oz. fresh squeezed lime juice
 * 2 dashes orange bitters
 * 1 lime wheel (optional), for garnish
 
 ## Directions
 
-1. Combine the tequila, Cointreau, light agave syrup, lime juice, and orange bitters in a mixing glass with ice and stir until combined and chilled.
+1. Combine the tequila, Cointreau, diluted agave syrup, lime juice, and orange bitters in a mixing glass with ice and stir until combined and chilled.
 
 1. Strain into a rocks glass full of fresh ice and optionally garnish with a lime wheel.
 
 ### Notes
 
-* Changed from the original: 1 oz. light agave syrup instead of ½ oz. diluted agave syrup.
+* Changed from the original: 1 oz. diluted agave syrup instead of ½ oz. diluted agave syrup.
 
 ---
