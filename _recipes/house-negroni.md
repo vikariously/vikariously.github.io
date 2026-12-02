@@ -52,7 +52,7 @@ Our house proportions for a Negroni: gin-forward with Beefeater, rich Cocchi Ver
 * 1¼ oz. Beefeater Gin
 * 1 oz. Cocchi Vermouth di Torino
 * ¾ oz. Campari
-* 1 wide strip lemon peel (optional), for garnish
+* 1 wide strip lemon peel or orange peel (optional), for garnish
 
 ## Directions
 
@@ -60,6 +60,6 @@ Our house proportions for a Negroni: gin-forward with Beefeater, rich Cocchi Ver
 
 1. Strain into a lowball glass over 1 large ice cube.
 
-1. If using the lemon peel garnish, express the peel over the glass before dropping it in.
+1. If using the lemon or orange peel garnish, express the peel over the glass and rub it around the rim before dropping it in.
 
 ---
